@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bai tap làm quen/Bai tap làm quen.csproj" />
+  <Project Path="BAI_01/BAI_01.csproj" />
+  <Project Path="BAI_02/BAI_02.csproj" />
+  <Project Path="BAI_03/BAI_03.csproj" />
+</Solution>
